@@ -1,0 +1,8 @@
+{
+  "name": "Student Productivity Hub",
+  "description": "A clean, functional dark-themed student dashboard featuring task management, custom subject tracking, a focus study timer, persistent profile, search, and dynamic statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
